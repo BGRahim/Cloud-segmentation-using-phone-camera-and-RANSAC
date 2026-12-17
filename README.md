@@ -21,20 +21,28 @@ jupyter lab
 ```
 
 ## Input data
-Set `BASE_DIR` in the first code cell to your project folder (it is currently an absolute path on the author's Mac).
+Set `BASE_DIR` in the first code cell to your project folder.
 
 ```
 BASE_DIR/
 ├── references_camera_calib/   # chessboard photos
-├── scene_1/
-├── scene_2/
-└── scene_3/
+├── scene_1/                   # photos of object 1
+├── scene_2/                   # photos of object 2
+└── scene_3/                   # photos of object 3
 ```
 
 - Photos must be `.jpg`, `.jpeg` or `.png` (convert HEIC first).
 - The chessboard has 19 × 13 inner corners; change `PATTERN_SIZE` for another board.
 - Calibration needs at least 5 photos where the board is detected.
-- Each scene needs at least 5 overlapping photos at the calibration resolution.
+
+## Photo requirements
+The project needs **three objects**, one in each of the folders `scene_1`, `scene_2` and `scene_3` inside the project folder.
+
+For each object:
+- Upload **at least 10 photos** to its folder.
+- Move around the object and take each photo with a rotation of about **5–10 degrees** around it compared to the previous one, so that neighbouring photos overlap strongly.
+- Keep the object in the frame, well lit and sharp. Textured surfaces give better results than plain or shiny ones.
+- Use the same phone, orientation and resolution as for the calibration photos, and keep the zoom fixed.
 
 ## Run
 Open the notebook and choose *Restart Kernel and Run All*.
@@ -64,3 +72,6 @@ Open the notebook and choose *Restart Kernel and Run All*.
 ## Results from the saved run
 - Calibration: RMS reprojection error of 0.681 px.
 - `scene_1`: only 3 of 20 cameras registered, giving 40 points. More overlap and more surface texture would likely help.
+
+## License
+All rights reserved. You may view this project, but using, copying or modifying it needs my written permission. See [LICENSE](LICENSE).
