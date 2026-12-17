@@ -21,7 +21,7 @@ jupyter lab
 ```
 
 ## Input data
-Set `BASE_DIR` in the first code cell to your project folder.
+Set `BASE_DIR` in the first code cell to your project folder (it is currently an absolute path on the author's Mac).
 
 ```
 BASE_DIR/
@@ -64,6 +64,3 @@ Open the notebook and choose *Restart Kernel and Run All*.
 ## Results from the saved run
 - Calibration: RMS reprojection error of 0.681 px.
 - `scene_1`: only 3 of 20 cameras registered, giving 40 points. More overlap and more surface texture would likely help.
-
-## License
-All rights reserved. You may view this project, but using, copying or modifying it needs my written permission. See [LICENSE](LICENSE).
